@@ -1,0 +1,6 @@
+{
+    "permisions": {
+        "allow": ["mcp__playwright"],
+        "deny": []
+    }
+}

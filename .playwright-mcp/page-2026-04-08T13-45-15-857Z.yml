@@ -1,0 +1,116 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e5]:
+      - heading "React Component Generator" [level=1] [ref=e7]
+      - generic [ref=e9]:
+        - generic [ref=e15]:
+          - generic [ref=e51]:
+            - generic [ref=e54]: Create a pricing card component
+            - img [ref=e57]
+          - generic [ref=e73]:
+            - img [ref=e76]
+            - generic [ref=e81]:
+              - generic [ref=e84]: Creating App.jsx
+              - separator [ref=e85]
+              - generic [ref=e88]: Creating PricingCard.jsx
+              - separator [ref=e89]
+              - generic [ref=e90]:
+                - paragraph [ref=e91]: "Done! Created a pricing card component with:"
+                - list [ref=e92]:
+                  - listitem [ref=e93]:
+                    - text: Reusable
+                    - code [ref=e94]: PricingCard
+                    - text: component with customizable name, price, description, and features
+                  - listitem [ref=e95]: Highlight option to showcase the most popular plan
+                  - listitem [ref=e96]: Check icons for features using lucide-react
+                  - listitem [ref=e97]: Hover scale effect and responsive grid layout
+                  - listitem [ref=e98]: Three example pricing tiers in the App
+        - generic [ref=e23]:
+          - textbox "Describe the React component you want to create..." [ref=e24]
+          - button [disabled] [ref=e25]:
+            - img [ref=e26]
+    - separator [ref=e29]
+    - generic [ref=e31]:
+      - generic [ref=e32]:
+        - tablist [ref=e34]:
+          - tab "Preview" [selected] [ref=e35]
+          - tab "Code" [ref=e36]
+        - generic [ref=e37]:
+          - button "Sign In" [ref=e38]
+          - button "Sign Up" [ref=e39]
+      - iframe [ref=e99]:
+        - generic [ref=f2e4]:
+          - heading "Simple, Transparent Pricing" [level=1] [ref=f2e5]
+          - generic [ref=f2e6]:
+            - generic [ref=f2e8]:
+              - heading "Starter" [level=3] [ref=f2e9]
+              - paragraph [ref=f2e10]: Perfect for getting started
+              - generic [ref=f2e11]:
+                - generic [ref=f2e12]: $29
+                - text: /month
+              - button "Get Started" [ref=f2e13] [cursor=pointer]
+              - generic [ref=f2e14]:
+                - generic [ref=f2e15]:
+                  - img [ref=f2e16]
+                  - generic [ref=f2e18]: Up to 10 projects
+                - generic [ref=f2e19]:
+                  - img [ref=f2e20]
+                  - generic [ref=f2e22]: Basic analytics
+                - generic [ref=f2e23]:
+                  - img [ref=f2e24]
+                  - generic [ref=f2e26]: Community support
+                - generic [ref=f2e27]:
+                  - img [ref=f2e28]
+                  - generic [ref=f2e30]: 1 GB storage
+            - generic [ref=f2e31]:
+              - generic [ref=f2e32]: MOST POPULAR
+              - generic [ref=f2e33]:
+                - heading "Professional" [level=3] [ref=f2e34]
+                - paragraph [ref=f2e35]: Best for growing teams
+                - generic [ref=f2e36]:
+                  - generic [ref=f2e37]: $79
+                  - text: /month
+                - button "Get Started" [ref=f2e38] [cursor=pointer]
+                - generic [ref=f2e39]:
+                  - generic [ref=f2e40]:
+                    - img [ref=f2e41]
+                    - generic [ref=f2e43]: Unlimited projects
+                  - generic [ref=f2e44]:
+                    - img [ref=f2e45]
+                    - generic [ref=f2e47]: Advanced analytics
+                  - generic [ref=f2e48]:
+                    - img [ref=f2e49]
+                    - generic [ref=f2e51]: Priority support
+                  - generic [ref=f2e52]:
+                    - img [ref=f2e53]
+                    - generic [ref=f2e55]: 100 GB storage
+                  - generic [ref=f2e56]:
+                    - img [ref=f2e57]
+                    - generic [ref=f2e59]: Custom integrations
+            - generic [ref=f2e61]:
+              - heading "Enterprise" [level=3] [ref=f2e62]
+              - paragraph [ref=f2e63]: For large organizations
+              - generic [ref=f2e64]:
+                - generic [ref=f2e65]: $199
+                - text: /month
+              - button "Get Started" [ref=f2e66] [cursor=pointer]
+              - generic [ref=f2e67]:
+                - generic [ref=f2e68]:
+                  - img [ref=f2e69]
+                  - generic [ref=f2e71]: Unlimited everything
+                - generic [ref=f2e72]:
+                  - img [ref=f2e73]
+                  - generic [ref=f2e75]: Real-time analytics
+                - generic [ref=f2e76]:
+                  - img [ref=f2e77]
+                  - generic [ref=f2e79]: 24/7 dedicated support
+                - generic [ref=f2e80]:
+                  - img [ref=f2e81]
+                  - generic [ref=f2e83]: Unlimited storage
+                - generic [ref=f2e84]:
+                  - img [ref=f2e85]
+                  - generic [ref=f2e87]: Custom integrations
+                - generic [ref=f2e88]:
+                  - img [ref=f2e89]
+                  - generic [ref=f2e91]: SLA guarantee
+  - alert [ref=e50]

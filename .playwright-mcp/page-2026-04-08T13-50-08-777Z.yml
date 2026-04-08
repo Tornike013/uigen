@@ -1,0 +1,136 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e5]:
+      - heading "React Component Generator" [level=1] [ref=e7]
+      - generic [ref=e9]:
+        - generic [ref=e15]:
+          - generic [ref=e52]:
+            - generic [ref=e55]: Create a pricing card component
+            - img [ref=e58]
+          - generic [ref=e81]:
+            - img [ref=e84]
+            - generic [ref=e89]:
+              - generic [ref=e92]: Creating App.jsx
+              - separator [ref=e93]
+              - paragraph [ref=e95]: "Now creating the PricingCard component:"
+              - generic [ref=e98]: Creating PricingCard.jsx
+              - separator [ref=e99]
+              - generic [ref=e100]:
+                - paragraph [ref=e101]: "Done! Created a pricing card component with:"
+                - list [ref=e102]:
+                  - listitem [ref=e103]:
+                    - strong [ref=e104]: Dark, distinctive aesthetic
+                    - text: — neutral-950 background with amber/orange accents
+                  - listitem [ref=e105]:
+                    - strong [ref=e106]: Highlighted "Popular" tier
+                    - text: — scaled up with gradient border glow and badge
+                  - listitem [ref=e107]:
+                    - strong [ref=e108]: Bold typography
+                    - text: — large price display with strong hierarchy
+                  - listitem [ref=e109]:
+                    - strong [ref=e110]: Feature list
+                    - text: — gradient circular checkmarks instead of generic bullets
+                  - listitem [ref=e111]:
+                    - strong [ref=e112]: Interactive buttons
+                    - text: — gradient fill for highlighted card, subtle hover effects
+                  - listitem [ref=e113]:
+                    - strong [ref=e114]: Responsive layout
+                    - text: — stacks on mobile, scales on desktop
+                - paragraph [ref=e115]: The component is fully customizable via props (name, price, features, etc.) and includes smooth transitions and hover states.
+        - generic [ref=e23]:
+          - textbox "Describe the React component you want to create..." [ref=e24]
+          - button [disabled] [ref=e25]:
+            - img [ref=e26]
+    - separator [ref=e29]
+    - generic [ref=e31]:
+      - generic [ref=e32]:
+        - tablist [ref=e34]:
+          - tab "Preview" [selected] [ref=e35]
+          - tab "Code" [ref=e36]
+        - generic [ref=e37]:
+          - button "Sign In" [ref=e38]
+          - button "Sign Up" [ref=e39]
+      - iframe [ref=e80]:
+        - generic [ref=f5e4]:
+          - generic [ref=f5e5]:
+            - heading "Simple, Transparent Pricing" [level=1] [ref=f5e6]
+            - paragraph [ref=f5e7]: Choose the plan that fits your needs
+          - generic [ref=f5e8]:
+            - generic [ref=f5e10]:
+              - generic [ref=f5e11]:
+                - heading "Starter" [level=3] [ref=f5e12]
+                - paragraph [ref=f5e13]: Perfect for getting started
+              - generic [ref=f5e15]:
+                - generic [ref=f5e16]: $29
+                - generic [ref=f5e17]: /month
+              - generic [ref=f5e18]:
+                - generic [ref=f5e19]:
+                  - img [ref=f5e22]
+                  - generic [ref=f5e24]: Up to 10 projects
+                - generic [ref=f5e25]:
+                  - img [ref=f5e28]
+                  - generic [ref=f5e30]: Basic analytics
+                - generic [ref=f5e31]:
+                  - img [ref=f5e34]
+                  - generic [ref=f5e36]: Community support
+                - generic [ref=f5e37]:
+                  - img [ref=f5e40]
+                  - generic [ref=f5e42]: 1 GB storage
+                - generic [ref=f5e43]:
+                  - img [ref=f5e46]
+                  - generic [ref=f5e48]: Standard performance
+              - button "Get Started" [ref=f5e49] [cursor=pointer]
+            - generic [ref=f5e52]:
+              - generic [ref=f5e54]: POPULAR
+              - generic [ref=f5e55]:
+                - heading "Professional" [level=3] [ref=f5e56]
+                - paragraph [ref=f5e57]: For growing teams
+              - generic [ref=f5e59]:
+                - generic [ref=f5e60]: $79
+                - generic [ref=f5e61]: /month
+              - generic [ref=f5e62]:
+                - generic [ref=f5e63]:
+                  - img [ref=f5e66]
+                  - generic [ref=f5e68]: Unlimited projects
+                - generic [ref=f5e69]:
+                  - img [ref=f5e72]
+                  - generic [ref=f5e74]: Advanced analytics
+                - generic [ref=f5e75]:
+                  - img [ref=f5e78]
+                  - generic [ref=f5e80]: Priority support
+                - generic [ref=f5e81]:
+                  - img [ref=f5e84]
+                  - generic [ref=f5e86]: 100 GB storage
+                - generic [ref=f5e87]:
+                  - img [ref=f5e90]
+                  - generic [ref=f5e92]: High performance
+                - generic [ref=f5e93]:
+                  - img [ref=f5e96]
+                  - generic [ref=f5e98]: Custom integrations
+              - button "Start Free Trial" [ref=f5e99] [cursor=pointer]
+            - generic [ref=f5e101]:
+              - generic [ref=f5e102]:
+                - heading "Enterprise" [level=3] [ref=f5e103]
+                - paragraph [ref=f5e104]: For large organizations
+              - generic [ref=f5e107]: Custom
+              - generic [ref=f5e108]:
+                - generic [ref=f5e109]:
+                  - img [ref=f5e112]
+                  - generic [ref=f5e114]: Everything in Professional
+                - generic [ref=f5e115]:
+                  - img [ref=f5e118]
+                  - generic [ref=f5e120]: Dedicated account manager
+                - generic [ref=f5e121]:
+                  - img [ref=f5e124]
+                  - generic [ref=f5e126]: 24/7 phone support
+                - generic [ref=f5e127]:
+                  - img [ref=f5e130]
+                  - generic [ref=f5e132]: Unlimited storage
+                - generic [ref=f5e133]:
+                  - img [ref=f5e136]
+                  - generic [ref=f5e138]: Custom SLA
+                - generic [ref=f5e139]:
+                  - img [ref=f5e142]
+                  - generic [ref=f5e144]: Advanced security
+              - button "Contact Sales" [ref=f5e145] [cursor=pointer]
+  - alert [ref=e51]
